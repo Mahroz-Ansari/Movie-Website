@@ -1,0 +1,567 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ******** HEADER STYLING ********* */
+header {
+    width: 100%;
+    background-color: white;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    position: fixed;
+    top: 0;
+    z-index: 1;
+    position: relative;
+}
+
+.navbar {
+    width: 80%;
+    margin: auto;
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    width: 80px;
+    height: 60px;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links .link {
+    text-decoration: none;
+    color: black;
+    font-size: 1.1rem;
+}
+
+.green {
+    color: green;
+}
+
+.white {
+    color: white;
+}
+
+.bars {
+    display: none;
+}
+
+
+/* ******** HOME STYLING ********* */
+
+.home {
+    width: 100%;
+    background-color: rgb(70, 80, 96);
+}
+
+.homeContainer {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100vh;
+}
+
+.content {
+    color: white;
+
+}
+
+.content div {
+    font-size: .7rem;
+    margin-bottom: .5rem;
+    letter-spacing: .7px;
+}
+
+.content h1 {
+    max-width: 440px;
+    font-size: 2.5rem;
+}
+
+.content p {
+    font-size: .85rem;
+    max-width: 430px;
+    margin-block: .7rem 1.5rem;
+}
+
+.btn {
+    padding: 10px 15px;
+    border: none;
+    background-color: rgb(197, 8, 8);
+    color: white;
+    border-radius: 5px;
+    font-size: .7rem;
+}
+
+.image {
+    width: 400px;
+    height: 450px;
+    display: flex;
+}
+
+.image img {
+    width: 100%;
+    height: 100%;
+}
+
+/* ******** MOVIE STYLING ********* */
+
+.movie {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10rem 5rem;
+    margin-top: 10rem;
+    margin-bottom: 6rem;
+}
+
+.card {
+    width: 300px;
+    height: 350px;
+    background-color: white;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+
+}
+
+.movieImage {
+    width: 300px;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.movieImage img {
+    width: 250px;
+    height: 100%;
+    position: absolute;
+    bottom: 1.5rem;
+}
+
+.card button {
+    border: none;
+    width: 300px;
+    height: 50px;
+    background-color: black;
+    color: white;
+}
+
+/* ******** MOVIEDETAILS STYLING *********  */
+
+
+.cardContainer {
+    width: 80%;
+    margin: auto;
+}
+
+.movieCard {
+    display: flex;
+    margin: 8rem 0 4rem 0;
+}
+
+.cardImage {
+    width: 200px;
+    height: 290px;
+}
+
+.cardImage img {
+    width: 100%;
+    height: 100%;
+}
+
+.cardContent {
+    width: 400px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    height: 290px;
+    padding: 1rem;
+}
+
+.title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.title h4 {
+    color: darkblue;
+    font-size: 1.1rem;
+}
+
+.year {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.type {
+    background-color: skyblue;
+    color: white;
+    border-radius: 20px;
+    padding: .1rem .7rem;
+}
+
+.yer {
+    background-color: rgb(243, 150, 239);
+    color: white;
+    border-radius: 20px;
+    padding: .1rem .7rem;
+}
+
+.plot {
+    height: 58px;
+}
+
+.cardContent p {
+    color: gray;
+    margin-top: 1.5rem;
+}
+
+.cardContent button {
+    background-color: rgb(243, 150, 239);
+    color: white;
+    border-radius: 20px;
+    padding: .3rem 0;
+    border: none;
+    width: 365px;
+}
+
+.rating {
+    font-size: .9rem;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    color: gray;
+}
+
+/* ******** CONTACT STYLING *********  */
+
+.contact {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 7rem;
+    margin-bottom: 3rem;
+}
+
+.contact h6 {
+    font-size: 1.1rem;
+}
+
+.contact p {
+    font-size: .9rem;
+    color: gray;
+}
+
+form {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+form input {
+    width: 400px;
+    padding: 10px;
+    border: none;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+input:focus {
+    outline: none;
+}
+
+#mess {
+    width: 400px;
+    height: 100px;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    border: 1px solid gray;
+}
+
+#mess:focus {
+    outline: none;
+}
+
+/* ******** FOOTER STYLING *********  */
+
+.footerContainer {
+    background-color: rgb(49, 42, 42);
+    color: white;
+}
+
+.detail p {
+    font-size: .8rem;
+    color: gray;
+    margin-top: 1rem;
+}
+
+.footerContent {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    /* align-items: center; */
+    padding-block: 2rem;
+    /* background-color: antiquewhite; */
+}
+
+.right {
+    display: flex;
+    /* justify-content: space-between */
+    gap: 5rem;
+}
+
+.detail .para {
+    max-width: 180px;
+}
+
+.detail h6 {
+    font-size: 1.1rem;
+}
+
+.footerLogo {
+    font-weight: bold;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1.2rem;
+}
+
+.icons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.icons span {
+    width: 35px;
+    aspect-ratio: 1;
+    background-color: white;
+    border-radius: 50%;
+    /* line-height: 35px; */
+    color: black;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ******** ABOUT STYLING ********* */
+.about {
+    width: 80%;
+    margin: auto;
+}
+
+.aboutCard {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 6rem 0 3rem 0;
+    gap: 3rem;
+}
+
+.abtImage {
+    width: 900px;
+    height: 280px;
+}
+
+.abtImage img {
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+}
+
+.contentAbout {
+    color: black;
+
+}
+
+.contentAbout div {
+    font-size: 1.2rem;
+}
+
+.contentAbout span {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.contentAbout .strong {
+    margin-top: 1rem;
+}
+
+.aboutCard .part2 {
+    max-width: 750px;
+}
+
+.errorContainer {
+    height: 100vh;
+}
+
+.error {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+@media (max-width:1240px) {
+    /* .head {
+        padding-right: 1rem;
+    } */
+}
+
+@media (max-width:1024px) {
+    .homeContainer {
+        gap: 1rem;
+    }
+}
+
+@media (max-width:768px) {
+    header {
+        width: 90%;
+    }
+
+    .homeContainer .image img {
+        width: 300px;
+        height: 350px;
+    }
+
+    .aboutCard {
+        display: flex;
+        /* background-color: antiquewhite; */
+        flex-direction: column;
+        gap: 8rem;
+    }
+
+    .abtImage {
+        display: flex;
+        justify-content: center;
+        /* gap: 1rem; */
+    }
+
+    .aboutCard .abtImage img {
+        width: 580px;
+        height: 350px;
+    }
+
+    .part2 div:first-child {
+        order: 2;
+    }
+
+    .part2 div:last-child {
+        order: 1;
+    }
+
+    .card {
+        width: 250px;
+        height: 350px;
+    }
+
+    .movieImage {
+        width: 250px;
+    }
+
+    .movieImage img {
+        width: 200px;
+    }
+
+    .card button {
+        width: 250px;
+    }
+
+    .right {
+        gap: 3rem;
+    }
+
+    .footerContent {
+        gap: 5rem;
+    }
+}
+
+@media (max-width:600px) {
+    header {
+        width: 100%;
+        position: relative;
+    }
+
+    .bars {
+        display: block;
+    }
+
+    .nav-links {
+        display: block;
+        width: 100%;
+        margin: auto;
+        position: absolute;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background-color: white;
+        top: 100px;
+        left: 0;
+        padding-block: 20px;
+        border-radius: 15px;
+    }
+
+
+    .aboutCard .abtImage img {
+        width: 480px;
+        height: 350px;
+    }
+
+    .homeContainer {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5rem;
+    }
+
+
+
+    .movie {
+
+        gap: 10rem 5rem;
+
+    }
+
+    .card {
+        width: 400px;
+    }
+
+    .movieImage {
+        width: 400px;
+    }
+
+    .movieImage img {
+        width: 350px;
+    }
+
+    .card button {
+        width: 400px;
+    }
+
+    .footerContent {
+        display: flex;
+        flex-direction: column;
+    }
+}
